@@ -1,0 +1,137 @@
+/* Подключаем шрифты */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Roboto:wght@400;700&display=swap');
+
+/* CSS Переменные */
+:root {
+    --font-headings: 'Lora', serif;
+    --font-main: 'Roboto', sans-serif;
+    
+    --color-bg: #f5f3f0;
+    --color-surface: #ffffff;
+    --color-text-primary: #3a3a3a;
+    --color-text-secondary: #7a7a7a;
+    --color-accent-green: #4a6c52;
+    --color-accent-terracotta: #d87c4a;
+    --color-border: #e0e0e0;
+
+    --border-radius: 6px;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    --transition-speed: 0.3s ease;
+}
+
+/* Глобальные стили */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-primary);
+    background-color: var(--color-bg);
+    margin: 0;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.glass-panel {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+    border-radius: var(--border-radius);
+    padding: 2.5rem;
+}
+
+/* Формы */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--color-text-primary);
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    background: #fff;
+    color: var(--color-text-primary);
+    box-sizing: border-box;
+    transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--color-accent-green);
+    box-shadow: 0 0 0 3px rgba(74, 108, 82, 0.2);
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: var(--color-accent-green);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #38523f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-danger {
+    background-color: #c94a53;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #a13b42;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: var(--color-text-primary);
+}
+
+.btn-secondary:hover {
+    background-color: #c7c7c7;
+    transform: translateY(-2px);
+}
+
+.delete-confirmation {
+    padding: 40px;
+    text-align: center;
+}
+
+.error {
+    color: #c94a53;
+    padding: 10px;
+    background: #ffe6e8;
+    border-radius: var(--border-radius);
+}

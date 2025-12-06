@@ -1,0 +1,35 @@
+.post-card {
+    margin-bottom: 25px;
+    border-left: 4px solid var(--color-accent-terracotta);
+    padding-left: 2rem;
+    transition: box-shadow var(--transition-speed), transform var(--transition-speed);
+}
+
+.post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.post-card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.post-meta {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 8px;
+}
+
+.post-title {
+    font-family: var(--font-headings);
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+    color: var(--color-text-primary);
+}
+
+.post-description {
+    color: var(--color-text-secondary);
+}
